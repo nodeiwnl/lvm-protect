@@ -1,0 +1,31 @@
+{
+  "name": "nexus-obfuscator-bot",
+  "version": "2.0.0",
+  "description": "Discord bot for Lua/Luau script obfuscation (Roblox compatible)",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "setup": "bash setup.sh || setup.bat"
+  },
+  "keywords": [
+    "lua",
+    "luau",
+    "obfuscator",
+    "discord-bot",
+    "roblox"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}
